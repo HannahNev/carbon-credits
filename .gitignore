@@ -1,0 +1,14 @@
+# Jupyter
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+
+# Large raster / GIS data files (store externally)
+*.tif
+*.tiff
+*.img
+*.nc
+
+# OS
+.DS_Store
+Thumbs.db
